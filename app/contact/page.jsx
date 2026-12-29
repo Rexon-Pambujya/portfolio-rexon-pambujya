@@ -30,7 +30,7 @@ export default function ContactPage() {
               <p className="eyebrow mb-4">Say hello</p>
               <h1 className="h1 text-balance">Let's work together</h1>
               <p className="subtitle mt-6 max-w-md">
-                Reach out about a role, a project, or anything you think I'd
+                Reach out about a role, an AI workflow you want automated, or anything you think I'd
                 find interesting. I read every message and reply to most within
                 a couple of days.
               </p>
