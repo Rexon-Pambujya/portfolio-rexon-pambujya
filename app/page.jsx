@@ -2,6 +2,7 @@ import HeroVoyage from "@/components/voyage/HeroVoyage";
 import OceanGap from "@/components/voyage/OceanGap";
 import About from "@/components/sections/About";
 import Work from "@/components/sections/Work";
+import Services from "@/components/sections/Services";
 import ContactCta from "@/components/sections/ContactCta";
 
 export default function Home() {
@@ -17,6 +18,8 @@ export default function Home() {
         <About />
         <OceanGap label="Making way" />
         <Work />
+        <OceanGap label="Open for hire" />
+        <Services />
       </div>
 
       {/* the docking happens here, in clear water */}

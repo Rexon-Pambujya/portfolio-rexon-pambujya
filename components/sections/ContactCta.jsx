@@ -24,7 +24,7 @@ export default function ContactCta() {
             Have something you'd like to build?
           </h2>
           <p className="subtitle mx-auto mt-5 max-w-lg">
-            I'm open to new roles and interesting problems. The fastest way to
+            I'm open to new roles and freelance AI builds. The fastest way to
             reach me is email — I read everything.
           </p>
         </Reveal>

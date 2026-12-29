@@ -15,6 +15,7 @@ Edit a file → `git commit` → `git push` → Vercel redeploys in ~40 seconds.
 | LinkedIn / GitHub / LeetCode links | `socials.js` |
 | Page titles, meta description, nav | `site.js` |
 | The hero video | `hero.js` |
+| The freelance offer (price, fits, deliverables) | `services.js` |
 
 ---
 
