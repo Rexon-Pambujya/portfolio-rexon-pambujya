@@ -40,9 +40,11 @@ export default function Services() {
             <h2 className="section-title text-balance">{services.title}</h2>
 
             <div className="mt-5 flex flex-wrap gap-2">
-              <span className="rounded-full border border-primary/40 bg-primary/10 px-3 py-1 font-mono text-xs text-primary">
-                {services.price || "Fixed price"}
-              </span>
+              {services.price ? (
+                <span className="rounded-full border border-primary/40 bg-primary/10 px-3 py-1 font-mono text-xs text-primary">
+                  {services.price}
+                </span>
+              ) : null}
               <span className="rounded-full border border-border px-3 py-1 font-mono text-xs text-muted-foreground">
                 {services.duration}
               </span>

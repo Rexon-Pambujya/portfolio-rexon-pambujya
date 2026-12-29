@@ -1,8 +1,8 @@
 /**
  * The freelance offer shown on the homepage ("Work with me").
  *
- * `price`: leave "" to show "Fixed price" without a number, or set it,
- * e.g. "$1,500". Everything else renders as written.
+ * `price`: the text on the price badge. A number ("$1,500") or a phrase
+ * ("Pricing open to discuss"). Leave "" to hide the badge.
  */
 
 export const services = {
@@ -11,7 +11,7 @@ export const services = {
   pitch:
     "Show me one task your team hates doing by hand. I build an AI agent that does it inside the tools you already use, with a human approval step before anything is written or sent.",
 
-  price: "",
+  price: "Pricing open to discuss",
   duration: "Live in 2 weeks",
 
   /** Workflows that fit a two-week sprint well. */
